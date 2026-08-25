@@ -25,22 +25,17 @@ export default function Projects(){
                     PROJECTS
                 </h2>
 
-                <div className="max-w-[850px] mx-auto">
-                    {/* place-items-center akan memastikan kartu berada persis di tengah jika layarnya diperbesar */}
+                <div className="max-w-212.5 mx-auto">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 place-items-center">
                         
-                        {/* --- Kartu Proyek 1 --- */}
-                        {/* PERUBAHAN 2: Mengunci ukuran persis seperti Figma (w-[390px] h-[301px]) dan memakai flex-col */}
-                        <Link href="#" className="group flex flex-col w-full max-w-[390px] h-[301px] rounded-3xl overflow-hidden bg-[#222222] transition-transform duration-300 hover:-translate-y-2">
+                        <Link href="#" className="group flex flex-col w-full max-w-97.5 h-75.25 rounded-3xl overflow-hidden bg-[#222222] transition-transform duration-300 hover:-translate-y-2">
                             
-                            {/* Area Gambar (Thumbnail) - Tinggi diatur ke 210px agar proporsinya persis desain */}
-                            <div className="relative h-[210px] w-full bg-zinc-900 overflow-hidden shrink-0">
+                            <div className="relative h-52.5 w-full bg-zinc-900 overflow-hidden shrink-0">
                                 <div className="absolute inset-0 flex items-center justify-center text-zinc-600 text-sm">
                                     [Gambar Power of HTML]
                                 </div>
                             </div>
                             
-                            {/* Area Box Teks - flex-1 akan otomatis mengisi sisa tinggi dari 301px */}
                             <div className="flex-1 px-7 py-4 flex items-center justify-between">
                                 <div>
                                     <p className="text-[10px] font-bold text-zinc-400 mb-1 tracking-widest uppercase">
@@ -60,9 +55,9 @@ export default function Projects(){
                         </Link>
 
                         {/* --- Kartu Proyek 2 --- */}
-                        <Link href="#" className="group flex flex-col w-full max-w-[390px] h-[301px] rounded-3xl overflow-hidden bg-[#222222] transition-transform duration-300 hover:-translate-y-2">
+                        <Link href="#" className="group flex flex-col w-full max-w-97.5 h-75.25 rounded-3xl overflow-hidden bg-[#222222] transition-transform duration-300 hover:-translate-y-2">
                             
-                            <div className="relative h-[210px] w-full bg-zinc-900 overflow-hidden shrink-0">
+                            <div className="relative h-52.5 w-full bg-zinc-900 overflow-hidden shrink-0">
                                 <div className="absolute inset-0 flex items-center justify-center text-zinc-600 text-sm">
                                     [Gambar Unlock CSS Magic]
                                 </div>
