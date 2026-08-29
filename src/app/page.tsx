@@ -1,7 +1,7 @@
 import Navbar from '../components/layout/Navbar';
 import Hero from '../components/sections/Hero';
 import Projects from '../components/sections/Projects';
-import Footer from '../components/layout/Footer';
+import Contact from '../components/sections/Contact';
 
 export default function Home() {
   return (
@@ -10,8 +10,8 @@ export default function Home() {
       <div className="max-w-6xl mx-auto">
         <Hero />
         <Projects />
+        <Contact/>
       </div>
-      <Footer/>
     </main>
   );
 }
