@@ -16,15 +16,17 @@ export default function Contact() {
                     Feel free to contact me if you have any questions or just want to say hi.
                 </p>
 
-                <a href="mailto:emailanda@gmail.com" className="text-zinc-300 hover:text-white font-medium mb-10 transition-colors">
-                    emailanda@gmail.com
+                <a href="mailto:waffiqw999@gmail.com" className="text-zinc-300 hover:text-white font-medium mb-10 transition-colors">
+                    waffiqw999@gmail.com
                 </a>
 
                 <div className="flex items-center gap-4">
                     {socialLinks.map((social) => (
                         <a 
                             key={social.name}
-                            href={social.url} 
+                            href={social.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
                             className="w-11 h-11 rounded-full bg-[#3f3f46] flex items-center justify-center text-white hover:bg-[#F26522] transition-colors"
                             aria-label={social.name}
                         >
