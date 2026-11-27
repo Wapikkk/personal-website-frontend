@@ -11,10 +11,10 @@ export default function Projects() {
       <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-center">
         
         <div className="w-full lg:w-1/2 flex flex-col items-start">
-          <h2 className="text-5xl md:text-7xl font-extrabold text-white mb-6 uppercase tracking-tight">
-            Projects<span className="text-[#F26522]">.</span>
+          <h2 className="text-5xl md:text-7xl font-extrabold text-foreground mb-6 uppercase tracking-tight">
+            Projects<span className="text-accent">.</span>
           </h2>
-          <p className="text-zinc-400 text-base leading-relaxed max-w-md">
+          <p className="text-muted text-base leading-relaxed max-w-md">
             A curated selection of my works, ranging from scalable web applications to embedded hardware telemetry.
           </p>
         </div>
@@ -24,7 +24,7 @@ export default function Projects() {
           <div className="absolute -right-4 lg:-right-8 top-1/2 -translate-y-1/2 flex flex-col items-center gap-6 animate-pulse z-10">
             <button 
               onClick={() => handleScroll('up')}
-              className="text-zinc-500 hover:text-[#F26522] transition-colors focus:outline-none"
+              className="btn-swipe w-8 h-8 rounded-full flex items-center justify-center text-muted"
               aria-label="Scroll Up"
             >
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={3} stroke="currentColor" className="w-5 h-5">
@@ -34,7 +34,7 @@ export default function Projects() {
             
             <button 
               onClick={() => handleScroll('down')}
-              className="text-zinc-500 hover:text-[#F26522] transition-colors focus:outline-none"
+              className="btn-swipe w-8 h-8 rounded-full flex items-center justify-center text-muted"
               aria-label="Scroll Down"
             >
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={3} stroke="currentColor" className="w-5 h-5">

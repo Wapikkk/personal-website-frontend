@@ -5,7 +5,7 @@ import Contact from '../components/sections/Contact';
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#111111] selection:bg-orange-500/30">
+    <main className="min-h-screen bg-background selection:bg-orange-500/30">
       <Navbar />
       <div className="max-w-6xl mx-auto">
         <Hero />
