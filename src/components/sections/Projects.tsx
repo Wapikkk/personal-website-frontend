@@ -1,6 +1,5 @@
 "use client";
 
-import Link from 'next/link';
 import { useSnapScroll } from '@/src/hooks/useSnapScroll';
 import { projectsData } from '@/src/constants/projectsData';
 import ProjectCard from '@/src/components/ui/ProjectCard';
@@ -15,16 +14,9 @@ export default function Projects() {
           <h2 className="text-5xl md:text-7xl font-extrabold text-white mb-6 uppercase tracking-tight">
             Projects<span className="text-[#F26522]">.</span>
           </h2>
-          <p className="text-zinc-400 text-base leading-relaxed mb-10 max-w-md">
+          <p className="text-zinc-400 text-base leading-relaxed max-w-md">
             A curated selection of my works, ranging from scalable web applications to embedded hardware telemetry.
           </p>
-          
-          <Link href="/projects" className="inline-flex items-center gap-3 px-8 py-4 bg-white text-black font-bold rounded-full hover:bg-zinc-200 transition-all">
-            Learn More Projects
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor" className="w-5 h-5">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-            </svg>
-          </Link>
         </div>
 
         <div className="w-full lg:w-1/2 relative">

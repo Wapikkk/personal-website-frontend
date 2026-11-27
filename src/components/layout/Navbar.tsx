@@ -8,7 +8,6 @@ export default function Navbar() {
                 <div className="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 items-center gap-8 text-sm font-medium text-zinc-300">
                     <Link href="/" className="text-white hover:text-zinc-300 transition-colors">Home</Link>
                     <Link href="#projects" className="hover:text-white transition-colors">Projects</Link>
-                    <Link href="#experience" className="hover:text-white transition-colors">Experience</Link>
                     <Link href="#contact" className="hover:text-white transition-colors">Contact</Link>
                 </div>
             </nav>

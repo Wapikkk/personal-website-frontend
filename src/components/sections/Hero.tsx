@@ -3,11 +3,14 @@
 import Link from 'next/link';
 import { useTypingEffect } from '@/src/hooks/useTyipingEffect'; 
 
-export default function Hero() {
-  const text = useTypingEffect("Iam Fullstack Software Engineer", 100);
+const FIRST_LINE = "I am Fullstack ";
+const SECOND_LINE = "Software Engineer";
 
-  const firstLine = text.slice(0, 14);
-  const secondLine = text.slice(14);
+export default function Hero() {
+  const text = useTypingEffect(FIRST_LINE + SECOND_LINE, 100);
+
+  const firstLine = text.slice(0, FIRST_LINE.length);
+  const secondLine = text.slice(FIRST_LINE.length);
 
   return (
     <section className="pt-24 pb-32 px-4 md:px-8 w-full max-w-7xl mx-auto flex items-center min-h-[85vh]">
@@ -18,12 +21,12 @@ export default function Hero() {
             
                 <div className="text-white">
                     {firstLine}
-                    {text.length < 14 && <span className="animate-pulse font-light">|</span>}
+                    {text.length < FIRST_LINE.length && <span className="animate-pulse font-light">|</span>}
                 </div>
                 
                 <div className="bg-linear-to-r from-orange-400 via-pink-500 to-purple-500 bg-clip-text text-transparent pb-3 whitespace-nowrap">
                     {secondLine}
-                    {text.length >= 14 && <span className="text-white animate-pulse font-light ml-1 inline-block">|</span>}
+                    {text.length >= FIRST_LINE.length && <span className="text-white animate-pulse font-light ml-1 inline-block">|</span>}
                 </div>
             
             </h1>
@@ -34,9 +37,6 @@ export default function Hero() {
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4">
-                <Link  href="/cv.pdf" className="px-8 py-3 bg-white text-black font-semibold rounded-full hover:bg-zinc-200 transition-all">
-                    Download CV
-                </Link>
                 <Link href="#contact" className="px-8 py-3 bg-transparent border border-white text-white font-semibold rounded-full hover:bg-white/10 transition-all">
                     Contact Me
                 </Link>
