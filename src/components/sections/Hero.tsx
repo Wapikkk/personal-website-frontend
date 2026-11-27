@@ -12,11 +12,11 @@ export default function Hero() {
   const secondLine = text.slice(FIRST_LINE.length);
 
   return (
-    <section id="home" className="scroll-mt-24 pt-24 pb-32 px-4 md:px-8 w-full max-w-7xl mx-auto flex items-center min-h-[85vh]">
-      <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-8 items-center">
-        <div className="flex flex-col items-center md:items-start text-center md:text-left order-2 md:order-1">
+    <section id="home" className="scroll-mt-24 pt-10 pb-16 lg:pt-24 lg:pb-32 px-4 md:px-8 w-full max-w-7xl mx-auto flex items-center min-h-[85vh]">
+      <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+        <div className="flex flex-col items-center lg:items-start text-center lg:text-left order-2 lg:order-1">
             
-            <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-tight flex flex-col items-center md:items-start h-30 md:h-35 lg:h-45">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight flex flex-col items-center lg:items-start min-h-[2.75em] mb-4">
             
                 <div className="text-foreground">
                     {firstLine}
@@ -42,8 +42,8 @@ export default function Hero() {
             </div>
         </div>
 
-        <div className="flex justify-center md:justify-end order-1 md:order-2 w-full">
-          <div className="w-64 h-96 md:w-72 md:h-112 rounded-[200px] bg-linear-to-b from-orange-400 to-purple-500 p-1 shadow-2xl">
+        <div className="flex justify-center lg:justify-end order-1 lg:order-2 w-full">
+          <div className="w-48 h-64 sm:w-64 sm:h-96 lg:w-72 lg:h-112 rounded-[200px] bg-linear-to-b from-orange-400 to-purple-500 p-1 shadow-2xl">
             <div className="w-full h-full bg-surface rounded-[200px] overflow-hidden relative flex items-center justify-center text-muted text-sm">
                [Image Placeholder]
             </div>

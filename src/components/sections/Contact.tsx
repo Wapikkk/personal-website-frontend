@@ -2,12 +2,12 @@ import { socialLinks } from '@/src/constants/socialLinks';
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-24 px-4 md:px-8 w-full max-w-7xl mx-auto scroll-mt-24">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-8 items-center">
+    <section id="contact" className="py-16 lg:py-24 px-4 md:px-8 w-full max-w-7xl mx-auto scroll-mt-24">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
             
             <div className="flex flex-col items-start">
             
-                <h2 className="text-5xl md:text-7xl font-extrabold text-foreground mb-8 flex items-center whitespace-nowrap">
+                <h2 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold text-foreground mb-8 flex items-center whitespace-nowrap">
                     Get In Touch
                     <span className="text-foreground animate-pulse font-light ml-2 inline-block">|</span>
                 </h2>
@@ -36,8 +36,8 @@ export default function Contact() {
                 </div>
             </div>
 
-            <div className="w-full h-full flex justify-center md:justify-end">
-                <div className="w-full max-w-md h-100 bg-surface border border-line flex items-center justify-center text-muted overflow-hidden relative grayscale hover:grayscale-0 transition-all duration-500">
+            <div className="w-full h-full flex justify-center lg:justify-end">
+                <div className="w-full lg:max-w-md h-64 sm:h-80 lg:h-100 bg-surface border border-line flex items-center justify-center text-muted overflow-hidden relative grayscale hover:grayscale-0 transition-all duration-500">
                     [Gambar Workspace Anda]
                 </div>
             </div>
