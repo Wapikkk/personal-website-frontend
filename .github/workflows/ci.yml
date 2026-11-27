@@ -1,13 +1,11 @@
 name: CI
 
-# Kapan workflow dijalankan: setiap Pull Request ke main, dan setiap push ke main.
 on:
   pull_request:
     branches: [main]
   push:
     branches: [main]
 
-# Token workflow hanya boleh membaca kode.
 permissions:
   contents: read
 
@@ -22,8 +20,6 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
 
-      # npm ci memasang versi persis seperti di package-lock.json.
       - run: npm ci
       - run: npm run lint
-      # build juga memeriksa tipe TypeScript.
       - run: npm run build
