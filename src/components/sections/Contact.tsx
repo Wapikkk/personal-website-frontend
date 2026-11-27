@@ -7,16 +7,16 @@ export default function Contact() {
             
             <div className="flex flex-col items-start">
             
-                <h2 className="text-5xl md:text-7xl font-extrabold text-white mb-8 flex items-center whitespace-nowrap">
+                <h2 className="text-5xl md:text-7xl font-extrabold text-foreground mb-8 flex items-center whitespace-nowrap">
                     Get In Touch
-                    <span className="text-white animate-pulse font-light ml-2 inline-block">|</span>
+                    <span className="text-foreground animate-pulse font-light ml-2 inline-block">|</span>
                 </h2>
 
-                <p className="text-zinc-400 text-base md:text-lg mb-8 max-w-md leading-relaxed">
+                <p className="text-muted text-base md:text-lg mb-8 max-w-md leading-relaxed">
                     Feel free to contact me if you have any questions or just want to say hi.
                 </p>
 
-                <a href="mailto:waffiqw999@gmail.com" className="text-zinc-300 hover:text-white font-medium mb-10 transition-colors">
+                <a href="mailto:waffiqw999@gmail.com" className="text-foreground hover:text-accent font-medium mb-10 transition-colors">
                     waffiqw999@gmail.com
                 </a>
 
@@ -27,7 +27,7 @@ export default function Contact() {
                             href={social.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="w-11 h-11 rounded-full bg-[#3f3f46] flex items-center justify-center text-white hover:bg-[#F26522] transition-colors"
+                            className="btn-swipe w-11 h-11 rounded-full bg-surface-strong flex items-center justify-center text-foreground"
                             aria-label={social.name}
                         >
                             {social.icon}
@@ -37,7 +37,7 @@ export default function Contact() {
             </div>
 
             <div className="w-full h-full flex justify-center md:justify-end">
-                <div className="w-full max-w-md h-100 bg-zinc-900 border border-zinc-800 flex items-center justify-center text-zinc-500 overflow-hidden relative grayscale hover:grayscale-0 transition-all duration-500">
+                <div className="w-full max-w-md h-100 bg-surface border border-line flex items-center justify-center text-muted overflow-hidden relative grayscale hover:grayscale-0 transition-all duration-500">
                     [Gambar Workspace Anda]
                 </div>
             </div>
